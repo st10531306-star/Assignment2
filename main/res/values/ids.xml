@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="hackButton" type="id" />
+    <item name="mythButton" type="id" />
+    <item name="nextButton" type="id" />
+    <item name="questionText" type="id" />
+    <item name="feedbackText" type="id" />
+</resources>
